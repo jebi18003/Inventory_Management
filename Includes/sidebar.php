@@ -9,7 +9,7 @@
         <ul class="nav flex-column">
 
             <li class="nav-item mb-2">
-                <a href="dashboard.php" class="nav-link text-white">
+                <a href="../dashboard.php" class="nav-link text-white">
                     Dashboard
                 </a>
             </li>

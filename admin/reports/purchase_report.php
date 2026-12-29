@@ -81,28 +81,7 @@ if ($error === "") {
 
     <h2 class="mb-4">Purchase Report</h2>
 
-    <form method="GET" class="card card-body mb-4">
-        <div class="row">
-            <div class="col-md-4">
-                <label class="form-label">From Date</label>
-                <input type="date" name="from_date"
-                       class="form-control"
-                       value="<?= htmlspecialchars($from_date) ?>">
-            </div>
-
-            <div class="col-md-4">
-                <label class="form-label">To Date</label>
-                <input type="date" name="to_date"
-                       class="form-control"
-                       value="<?= htmlspecialchars($to_date) ?>">
-            </div>
-
-            <div class="col-md-4 d-flex align-items-end gap-2">
-                <button class="btn btn-primary">Generate Report</button>
-                <a href="purchase_report.php" class="btn btn-secondary">Reset</a>
-            </div>
-        </div>
-    </form>
+ 
 
     <?php if ($error): ?>
         <div class="alert alert-danger">

@@ -87,7 +87,7 @@ if ($error === "") {
 <div class="container mt-4">
 
     <h2 class="mb-4">Sales Report</h2>
-
+<!-- 
     <form method="GET" class="card card-body mb-4">
         <div class="row">
 
@@ -116,7 +116,7 @@ if ($error === "") {
             </div>
 
         </div>
-    </form>
+    </form> -->
 
     <?php if ($error !== ""): ?>
 
